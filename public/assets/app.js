@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const role=document.getElementById('role');const fields=document.getElementById('farmerFields');if(role&&fields){const toggle=()=>fields.hidden=role.value!=='farmer';role.addEventListener('change',toggle);toggle();}});
